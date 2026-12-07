@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CTailscale",
-            url: "https://github.com/AkinoKaede/libtailscale-spm/releases/download/tailscale.1.104.7-2/CTailscale.xcframework.zip",
-            checksum: "02f5aa062109f369b727c6d7cd28c7c291acbb83d720cc86da55b42d2fe383b5"
+            url: "https://github.com/AkinoKaede/libtailscale-spm/releases/download/tailscale.1.106.4-1/CTailscale.xcframework.zip",
+            checksum: "23df63d56e583bfa1210e0d63e867e9bfc41300603d3042014893b518c18374d"
         ),
         .target(
             name: "TailscaleKit", dependencies: ["CTailscale"],
