@@ -1,8 +1,8 @@
 diff --git a/tsnetctest/tsnetctest.go b/tsnetctest/tsnetctest.go
-index 1d43529475ff03cf92f8e0ba4d246b17d892f17e..60aab2fa7e1d0841e4095698f8a4ffc61eca0d41 100644
+index faa23c910312b08ad6997127bc581a7b32f7bdc1..3407273ae1bffdb1ed15f9f845727662481f543f 100644
 --- a/tsnetctest/tsnetctest.go
 +++ b/tsnetctest/tsnetctest.go
-@@ -323,7 +323,7 @@ import (
+@@ -360,7 +360,7 @@ import (
  	"time"
  
  	"tailscale.com/net/netns"
